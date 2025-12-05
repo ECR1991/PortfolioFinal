@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enrique Crespo | Técnico ASIR & Ciberseguridad</title>
+
+    <!-- Fuente tipo consola -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- FONDO MATRIX -->
+    <canvas id="matrix"></canvas>
+
+    <!-- ICONOS HACKER FLOTANTES -->
+    <div class="floating-icons">
+        <i class="fa-solid fa-bug"></i>
+        <i class="fa-solid fa-skull-crossbones"></i>
+        <i class="fa-solid fa-shield-halved"></i>
+        <i class="fa-solid fa-code"></i>
+        <i class="fa-solid fa-terminal"></i>
+        <i class="fa-solid fa-microchip"></i>
+    </div>
+
+    <!-- TOPBAR / TABS -->
+    <header class="topbar">
+        <div class="logo">
+            <span class="logo-bracket">&lt;</span>ENRIQUE_C<span class="logo-bracket">/&gt;</span>
+        </div>
+        <nav class="nav">
+            <a href="#" class="nav-link active" data-section="hero">Inicio</a>
+            <a href="#" class="nav-link" data-section="sobre-mi">Sobre mí</a>
+            <a href="#" class="nav-link" data-section="skills">Skills</a>
+            <a href="#" class="nav-link" data-section="experiencia">Experiencia</a>
+            <a href="#" class="nav-link" data-section="formacion">Formación</a>
+            <a href="#" class="nav-link" data-section="certificaciones">Certificaciones</a>
+            <a href="#" class="nav-link" data-section="proyectos">Proyectos</a>
+            <a href="#" class="nav-link" data-section="contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- VISTAS / SECCIONES (TABS) -->
+
+    <!-- HERO / INICIO -->
+    <section id="hero" class="hero section section-view active-view">
+        <div class="hero-left">
+            <p class="hero-tag">// Técnico en ASIR & Ciberseguridad</p>
+
+            <!-- NOMBRE CON GLITCH -->
+            <h1 class="hero-title glitch" data-text="Enrique Crespo">
+                Enrique Crespo
+            </h1>
+
+            <h2 class="hero-subtitle">
+                <span id="typing"></span><span class="cursor">▌</span>
+            </h2>
+
+            <p class="hero-text">
+                Estudiante de Grado Superior de Administración de Sistemas Informáticos en Red y Ciberseguridad,
+                con experiencia previa en gestión, liderazgo y resolución de problemas. Me gusta entender cómo
+                funciona todo “por debajo”, automatizar tareas y dejar la infraestructura mejor de lo que me la encontré.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="https://github.com/ECR1991" target="_blank" class="btn btn-primary">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/adminenrique/" target="_blank" class="btn btn-outline">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="EnriqueCrespoRamirezCVPracticas.pdf" target="_blank" class="btn btn-outline btn-sm">
+                    <i class="fa-solid fa-file-arrow-down"></i> Descargar CV
+                </a>
+            </div>
+
+            <!-- Consola -->
+            <div class="hero-console">
+                <div class="console-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="console-title">terminal@portfolio:~</span>
+                </div>
+                <div class="console-body">
+                    <p>$ whoami</p>
+                    <p class="console-output">enrique_crespo</p>
+
+                    <p>$ role</p>
+                    <p class="console-output">Técnico ASIR · Ciberseguridad en formación</p>
+
+                    <p>$ location</p>
+                    <p class="console-output">Madrid, España (28044)</p>
+
+                    <p>$ status</p>
+                    <p class="console-output success">OPEN TO IT INTERNSHIPS</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TARJETA DERECHA -->
+        <div class="hero-right">
+            <div class="profile-card">
+                <div class="profile-glow"></div>
+
+                <!-- Foto que alterna -->
+                <img id="profile-photo" src="kikefoto.png" alt="Foto de Enrique Crespo" class="profile-photo">
+
+                <div class="profile-info">
+                    <p class="profile-role">Técnico en formación</p>
+                    <p class="profile-location"><i class="fa-solid fa-location-dot"></i> Madrid · 28044</p>
+                    <p class="profile-status"><i class="fa-solid fa-signal"></i> Disponible para prácticas IT</p>
+                </div>
+
+                <div class="profile-tags">
+                    <span>ASIR</span>
+                    <span>Ciberseguridad</span>
+                    <span>Cloud & Virtualización</span>
+                </div>
+
+                <div class="profile-icons">
+                    <a href="mailto:Ecr29287@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+34662226201" title="Teléfono"><i class="fa-solid fa-phone"></i></a>
+                    <a href="https://github.com/ECR1991" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/adminenrique/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section section-view">
+        <h2 class="section-title">&lt;Sobre_mí/&gt;</h2>
+        <div class="section-grid">
+            <div class="card">
+                <h3>Resumen profesional</h3>
+                <p>
+                    Desde pequeño he estado rodeado de consolas, ordenadores y videojuegos. Empecé
+                    desmontando mandos y cacharreando con el PC familiar “para ver qué pasaba” y acabé
+                    siendo la persona a la que todo el mundo llamaba cuando algo no funcionaba.
+                </p>
+                <p>
+                    Durante años trabajé en sectores alejados de la informática, principalmente en
+                    distribución y atención al cliente. Esa etapa me dio algo que hoy considero
+                    diferencial como técnico: paciencia, empatía, gestión de tiempos y una mentalidad
+                    totalmente orientada a servicio y resultados.
+                </p>
+                <p>
+                    En un momento decidí alinear lo que me apasiona con lo que hago a diario y di un
+                    giro profesional hacia la tecnología. Empecé a formarme en Administración de Sistemas
+                    Informáticos en Red y Ciberseguridad, montando laboratorios en casa, practicando
+                    con entornos virtualizados y descubriendo áreas como redes, cloud y hacking ético.
+                </p>
+                <p>
+                    Hoy busco unas prácticas en las que pueda aportar mi experiencia previa con personas
+                    y mi nueva base técnica, aprender de un equipo senior y convertirme en un recurso
+                    fiable para el departamento de sistemas o seguridad que confíe en mí.
+                </p>
+            </div>
+            <div class="card">
+                <h3>Cómo trabajo</h3>
+                <ul class="bullet-list">
+                    <li>Me gusta documentar todo: comandos, incidencias, soluciones y procedimientos.</li>
+                    <li>Si no sé algo, lo investigo, pruebo en laboratorio y pido feedback para mejorar.</li>
+                    <li>Pienso siempre en el impacto en el usuario final y en el negocio, no sólo en la tecnología.</li>
+                    <li>Prefiero automatizar tareas repetitivas y dejar los procesos más limpios de cómo me los encontré.</li>
+                    <li>Disfruto especialmente de los retos donde hay que analizar, aislar causas raíz y probar hipótesis.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-view">
+        <h2 class="section-title">&lt;Skills/&gt;</h2>
+        <div class="section-grid">
+            <div class="card">
+                <h3>Hard Skills</h3>
+                <ul class="tag-list">
+                    <li>Administración Windows Server</li>
+                    <li>Administración Linux</li>
+                    <li>Active Directory & GPO</li>
+                    <li>Servicios de red (DNS, DHCP, VPN)</li>
+                    <li>Virtualización (VirtualBox, VMware)</li>
+                    <li>Conceptos de cloud (Azure, AWS)</li>
+                    <li>Bases de datos (MySQL, PostgreSQL)</li>
+                    <li>Monitorización básica (Zabbix, etc.)</li>
+                    <li>Servidores de correo y web</li>
+                    <li>Copias de seguridad & restauración</li>
+                    <li>Hardening básico de sistemas</li>
+                    <li>Scripts sencillos en Bash y PowerShell</li>
+                    <li>Herramientas de ofimática y M365</li>
+                    <li>Git y GitHub para control de versiones</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Soft Skills</h3>
+                <ul class="tag-list">
+                    <li>Trabajo en equipo</li>
+                    <li>Comunicación con usuarios no técnicos</li>
+                    <li>Gestión de incidencias bajo presión</li>
+                    <li>Organización y priorización de tareas</li>
+                    <li>Aprendizaje autónomo</li>
+                    <li>Adaptación al cambio</li>
+                    <li>Pensamiento analítico</li>
+                    <li>Orientación al detalle</li>
+                    <li>Liderazgo y coordinación de pequeños equipos</li>
+                    <li>Resolución de conflictos</li>
+                    <li>Empatía y paciencia</li>
+                    <li>Actitud proactiva y curiosa</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Idiomas & info</h3>
+                <ul class="bullet-list">
+                    <li>Español nativo.</li>
+                    <li>Inglés B1 (en mejora continua, especialmente vocabulario técnico).</li>
+                    <li>Carnet de conducir y vehículo propio.</li>
+                    <li>Disponibilidad total y flexibilidad horaria.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia" class="section section-view">
+        <h2 class="section-title">&lt;Experiencia/&gt;</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Técnico Informático (Prácticas 1.º año)</h3>
+                    <p class="timeline-meta">UNIVECS · 2025</p>
+                    <p>
+                        Soporte a usuarios y mantenimiento de la infraestructura en un entorno real,
+                        aplicando los conocimientos del ciclo de ASIR.
+                    </p>
+                    <ul class="bullet-list">
+                        <li>Preparación de equipos: instalación de sistemas operativos, software corporativo y configuración inicial.</li>
+                        <li>Resolución de incidencias de primer nivel (red, impresoras, cuentas de usuario, accesos a recursos compartidos).</li>
+                        <li>Documentación de procedimientos y creación de pequeñas guías para usuarios.</li>
+                        <li>Participación en tareas de copia de seguridad y verificación de restauración.</li>
+                        <li>Colaboración en la mejora de inventario de hardware y control de activos.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Auxiliar</h3>
+                    <p class="timeline-meta">CARREFOUR · 2019 – 2025</p>
+                    <p>
+                        Trabajo en gran superficie con alto volumen de clientes, combinando atención al
+                        público, logística y coordinación de tareas con el equipo.
+                    </p>
+                    <ul class="bullet-list">
+                        <li>Atención al cliente y resolución de incidencias en caja y en sala de ventas.</li>
+                        <li>Gestión de stock, reposición y control de inventario en diferentes secciones.</li>
+                        <li>Coordinación con el equipo para cumplir objetivos diarios y campañas específicas.</li>
+                        <li>Uso de herramientas corporativas para consultas de productos, precios y promociones.</li>
+                        <li>Apoyo en tareas de cierre de tienda y cuadre de caja.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Mozo de almacén</h3>
+                    <p class="timeline-meta">TRANSGESA · 2016 – 2017</p>
+                    <p>
+                        Operativa en almacén logístico con plazos ajustados, donde la organización y la
+                        coordinación son clave para que todo llegue a tiempo.
+                    </p>
+                    <ul class="bullet-list">
+                        <li>Recepción, clasificación y ubicación de mercancía según procedimientos.</li>
+                        <li>Preparación de pedidos y gestión de salidas de material.</li>
+                        <li>Uso de herramientas de gestión de almacén y lectura de códigos de barras.</li>
+                        <li>Control básico de calidad y verificación de embalajes.</li>
+                        <li>Colaboración con el equipo de transporte para optimizar tiempos de carga.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Dependiente</h3>
+                    <p class="timeline-meta">ILLAGAR · 2016 – 2017</p>
+                    <p>
+                        Atención directa al cliente en tienda, aprendiendo a detectar necesidades y a
+                        ofrecer soluciones rápidas y claras.
+                    </p>
+                    <ul class="bullet-list">
+                        <li>Venta directa, asesoramiento al cliente y resolución de dudas.</li>
+                        <li>Gestión de pedidos, reposición y control de stock en tienda.</li>
+                        <li>Cobro en caja y cierre de caja diario.</li>
+                        <li>Mantenimiento del orden y la imagen del punto de venta.</li>
+                        <li>Gestión de incidencias y comunicación con proveedores cuando era necesario.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMACIÓN -->
+    <section id="formacion" class="section section-view">
+        <h2 class="section-title">&lt;Formación/&gt;</h2>
+        <div class="section-grid">
+            <div class="card">
+                <h3>Estudios reglados</h3>
+                <ul class="bullet-list">
+                    <li>FP Grado Superior ASIR — ThePower Prometeo.</li>
+                    <li>Máster de Ciberseguridad — ThePower Prometeo.</li>
+                    <li>Prueba de acceso a la universidad — UNED.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>En paralelo</h3>
+                <p>
+                    Mientras finalizo ASIR, dedico parte de mi tiempo libre a laboratorios prácticos de
+                    ciberseguridad, administración de Linux, redes y servicios cloud. Mi objetivo es
+                    llegar a las prácticas con experiencia real en entornos controlados, no sólo teoría.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICACIONES -->
+    <section id="certificaciones" class="section section-view">
+        <h2 class="section-title">&lt;Certificaciones_en_progreso/&gt;</h2>
+        <div class="section-grid">
+            <div class="card">
+                <h3>Ruta Cloud & Redes</h3>
+                <ul class="tag-list">
+                    <li>AZ-900 (Microsoft Azure Fundamentals)</li>
+                    <li>CCST IT Support</li>
+                    <li>CCST Networking</li>
+                    <li>CCST Cybersecurity</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Objetivo</h3>
+                <p>
+                    Construir un perfil sólido de administrador de sistemas con foco en cloud y ciberseguridad,
+                    combinando formación oficial con prácticas reales y proyectos propios.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section section-view">
+        <h2 class="section-title">&lt;Proyectos_destacados/&gt;</h2>
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-header">
+                    <span class="project-status">Cloud</span>
+                    <h3>Arquitectura en la nube</h3>
+                </div>
+                <p>
+                    Proyecto donde trabajo conceptos de arquitectura cloud, buenas prácticas de despliegue
+                    y organización de recursos en entornos de nube pública.
+                </p>
+                <ul class="project-tags">
+                    <li>Cloud</li>
+                    <li>Arquitectura</li>
+                    <li>Práctica ASIR</li>
+                </ul>
+                <a href="https://github.com/ECR1991/Arquitectura-en-la-nube" target="_blank" class="project-link">
+                    Ver repositorio <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-header">
+                    <span class="project-status">Labs</span>
+                    <h3>Laboratorios de ciberseguridad & sistemas</h3>
+                </div>
+                <p>
+                    Colección de prácticas sobre administración de sistemas, redes, clonación de discos,
+                    servidores de correo, monitorización y Windows/Linux hardening.
+                </p>
+                <ul class="project-tags">
+                    <li>Sistemas</li>
+                    <li>Ciberseguridad</li>
+                    <li>ASIR</li>
+                </ul>
+                <a href="https://github.com/ECR1991" target="_blank" class="project-link">
+                    Ver más proyectos <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section section-view">
+        <h2 class="section-title">&lt;Contacto/&gt;</h2>
+        <div class="section-grid">
+            <div class="card">
+                <h3>Hablemos</h3>
+                <p>
+                    Si crees que encajo en tu equipo o quieres conocer mejor mi perfil, estaré encantado de hablar contigo.
+                </p>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:Ecr29287@gmail.com">Ecr29287@gmail.com</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+34662226201">+34 662 226 201</a></li>
+                    <li><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/adminenrique/" target="_blank">/in/adminenrique</a></li>
+                    <li><i class="fa-brands fa-github"></i> <a href="https://github.com/ECR1991" target="_blank">@ECR1991</a></li>
+                </ul>
+            </div>
+
+            <div class="card contact-terminal">
+                <div class="console-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="console-title">contact.sh</span>
+                </div>
+                <div class="console-body">
+                    <p>$ ./send_message.sh --to "Enrique Crespo"</p>
+                    <p class="console-output">&gt; Email: Ecr29287@gmail.com</p>
+                    <p class="console-output">&gt; LinkedIn: /in/adminenrique</p>
+                    <p class="console-output success">&gt; STATUS: READY TO CONNECT_</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© <span id="year"></span> Enrique Crespo — Portfolio generado desde la consola.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
